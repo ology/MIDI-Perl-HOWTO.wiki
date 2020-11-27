@@ -18,4 +18,4 @@
 
 * Write the score to a MIDI file
 
-[Example 3](../blob/main/ex-01-04.pl)
+[Example 4](../blob/main/ex-01-04.pl)
