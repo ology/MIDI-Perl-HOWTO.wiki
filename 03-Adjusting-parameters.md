@@ -4,4 +4,4 @@
 
 * Tempo and volume
 
-[Example 1](../blob/main/ex-03-02.pl)
+[Example 2](../blob/main/ex-03-02.pl)
