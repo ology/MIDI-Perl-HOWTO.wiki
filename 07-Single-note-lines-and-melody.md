@@ -7,3 +7,5 @@ Please refer to the examples [1](../blob/main/ex-04-01.pl), [2](../blob/main/ex-
 [Example 1](../blob/main/ex-07-01.pl)
 
 * Phrasing and pauses
+
+This bit requires creativity and cannot be programmed.
