@@ -14,8 +14,6 @@ For MIDI-Perl "C4" and "60" are identical.
 
 [Example 3](../blob/main/ex-04-03.pl)
 
-* By logical choice
-
-* By mathematical computation
-
 * Converting note formats
+
+[Example 4](../blob/main/ex-04-04.pl)
