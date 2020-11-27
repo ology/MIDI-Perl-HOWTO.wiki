@@ -23,3 +23,7 @@ Sometimes a dyad (2-note "chord", like the I and V notes) suffices to give the i
 [Example 3](../blob/main/ex-08-03.pl)
 
 * Inversions
+
+Say we have a chord like <C E G> - C major, and we want the first or second inversion.  Sure, we *could* just rewrite it to be <E G C> or <G C E>.  But that's not programming!
+
+[Example 4](../blob/main/ex-08-04.pl)
