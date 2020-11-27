@@ -21,3 +21,5 @@ Another option, if constructing guitar chords, is to use the [MIDI::Chord::Guita
 Sometimes a dyad (2-note "chord", like the I and V notes) suffices to give the impression that chords are happening if there is a melodic line, which effectively adds the third note.
 
 [Example 3](../blob/main/ex-08-03.pl)
+
+* Inversions
