@@ -10,6 +10,10 @@ For MIDI-Perl "C4" and "60" are identical.
 
 [Example 2](../blob/main/ex-04-02.pl)
 
+* Within an array of scales
+
+[Example 3](../blob/main/ex-04-03.pl)
+
 * By logical choice
 
 * By mathematical computation
