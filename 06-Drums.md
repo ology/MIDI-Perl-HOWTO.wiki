@@ -10,6 +10,4 @@
 
 [Example 3](../blob/main/ex-06-03.pl)
 
-* Making up unique grooves
-
-[Clyde Stubblefield, Cold Sweat](https://github.com/ology/MIDI-Drummer-Tiny/blob/master/eg/cold-sweat)
+* Making up unique grooves like [Clyde Stubblefield, Cold Sweat](https://github.com/ology/MIDI-Drummer-Tiny/blob/master/eg/cold-sweat)
