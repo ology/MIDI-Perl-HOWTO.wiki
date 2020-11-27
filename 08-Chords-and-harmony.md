@@ -24,6 +24,6 @@ Sometimes a dyad (2-note "chord", like the I and V notes) suffices to give the i
 
 * Inversions
 
-Say we have a chord like C major (C-E-G), and we want the first or second inversion.  Sure, we *could* just rewrite it to be E-G-C or G-C-E.  But that's not programming!
+Say we have a chord like C major (C4-E4-G4), and we want the first or second inversion.  Sure, we *could* just rewrite it to be E4-G4-C5 or G4-C5-E5.  But that's not programming!
 
 [Example 4](../blob/main/ex-08-04.pl)
