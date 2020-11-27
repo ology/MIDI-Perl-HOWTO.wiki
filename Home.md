@@ -1,1 +1,1 @@
-Welcome to the MIDI-Perl-HOWTO wiki!
+Welcome to the MIDI-Perl HOWTO wiki!
