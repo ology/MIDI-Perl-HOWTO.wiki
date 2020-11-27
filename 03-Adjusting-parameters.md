@@ -1,4 +1,4 @@
-* Setting channels and patches
+* Setting channels, patches, and note volume
 
 [Example 1](../blob/main/ex-03-01.pl)
 
