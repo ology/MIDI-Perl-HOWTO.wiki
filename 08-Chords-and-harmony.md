@@ -14,4 +14,4 @@ Same with the guitar.  A standard tuned guitar has its lowest note at E2.  Codin
 
 * Use a dyad
 
-Sometimes a dyad (2-note "chord") suffices to give the impression that chords are happening if there is a melodic line, which effectively adds the third note.
+Sometimes a dyad (2-note "chord", like the I and V notes) suffices to give the impression that chords are happening if there is a melodic line, which effectively adds the third note.
