@@ -12,4 +12,4 @@
 
 * Making up unique grooves
 
-[James Brows, Cold Sweat]https://github.com/ology/MIDI-Drummer-Tiny/blob/master/eg/cold-sweat)
+[James Brows, Cold Sweat](https://github.com/ology/MIDI-Drummer-Tiny/blob/master/eg/cold-sweat)
