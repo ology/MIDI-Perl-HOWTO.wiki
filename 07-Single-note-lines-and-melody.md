@@ -8,4 +8,4 @@ Please refer to the examples [1](../blob/main/ex-04-01.pl), [2](../blob/main/ex-
 
 * Phrasing and pauses
 
-This bit requires creativity and cannot be programmed.
+This bit requires creativity and cannot really be programmed!  But, that being said, phrases *can* be generated with the upcoming partitioning module combined with logical pitch generation...
