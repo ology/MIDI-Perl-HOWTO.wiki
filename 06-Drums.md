@@ -12,4 +12,4 @@
 
 * Making up unique grooves
 
-[James Brown, Cold Sweat](https://github.com/ology/MIDI-Drummer-Tiny/blob/master/eg/cold-sweat)
+[Clyde Stubblefield, Cold Sweat](https://github.com/ology/MIDI-Drummer-Tiny/blob/master/eg/cold-sweat)
