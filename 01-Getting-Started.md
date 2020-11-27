@@ -2,6 +2,8 @@
 
 * Code essentials
 
+[Example 1](../blob/main/ex-01-01.pl)
+
 * Handy debugging
 
 * Importing MIDI methods
