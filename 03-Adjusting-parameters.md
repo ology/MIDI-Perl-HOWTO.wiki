@@ -1,5 +1,5 @@
 * Setting channels and patches
 
-[Example 2](../blob/main/ex-02-02.pl)
+[Example 1](../blob/main/ex-03-01.pl)
 
 * Tempo and volume
