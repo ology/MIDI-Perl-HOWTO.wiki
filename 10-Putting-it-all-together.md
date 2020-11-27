@@ -8,10 +8,14 @@
 
 * What to do with the results?
 
-1. Import into a digital audio workstation (DAW)
+1. Turn into an MP3 on the command-line
 
-2. Reassign better patches
+`timidity -c ~/timidity.cfg foo.mid -Ow -o - | ffmpeg -i - -acodec libmp3lame -ab 64k ~/Music/foo.mp3`
 
-3. Add better drums
+2. Import into a digital audio workstation (DAW)
 
-4. Imagination!
+3. Reassign better patches
+
+4. Add better drums
+
+5. Imagination!
