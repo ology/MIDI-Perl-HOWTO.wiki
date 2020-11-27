@@ -14,9 +14,7 @@ Same with the guitar.  A standard tuned guitar has its lowest note at E2.  Codin
 
 Here, the [Music::Chord::Note](https://metacpan.org/pod/Music::Chord::Note) module is used.  Notice that it does not include an octave number for the notes of the chord.  That means we use the default that is set in the [MIDI::Util](https://metacpan.org/pod/MIDI::Util) setup_score() function, which is the 4th octave.
 
-Another option, if constructing guitar chords, is to use the [MIDI::Chord::Guitar](https://metacpan.org/pod/MIDI::Chord::Guitar) module:
-
-[Autumn Leaves](https://github.com/ology/MIDI-Chord-Guitar/blob/main/eg/autumn-leaves)
+Another option, if constructing guitar chords, is to use the [MIDI::Chord::Guitar](https://metacpan.org/pod/MIDI::Chord::Guitar) module, which includes octaves for the notes. For example: [Autumn Leaves](https://github.com/ology/MIDI-Chord-Guitar/blob/main/eg/autumn-leaves)
 
 * Use a dyad
 
