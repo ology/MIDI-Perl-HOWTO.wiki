@@ -4,4 +4,6 @@ Please refer to the examples [1](../blob/main/ex-04-01.pl), [2](../blob/main/ex-
 
 * By logical choice…
 
+[Example 1](../blob/main/ex-07-01.pl)
+
 * Phrasing and pauses
