@@ -4,6 +4,12 @@
 
 * A steady pulse
 
+[Example 2](../blob/main/ex-06-02.pl)
+
 * A backbeat rhythm
 
+[Example 3](../blob/main/ex-06-03.pl)
+
 * Making up unique grooves
+
+[James Brows, Cold Sweat]https://github.com/ology/MIDI-Drummer-Tiny/blob/master/eg/cold-sweat)
