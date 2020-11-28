@@ -8,7 +8,7 @@
 
 * What to do with the results?
 
-   - Import into a digital audio workstation (DAW)
+   - Import into a [digital audio workstation](https://en.wikipedia.org/wiki/Digital_audio_workstation) (DAW)
 
    - Reassign better patches
 
