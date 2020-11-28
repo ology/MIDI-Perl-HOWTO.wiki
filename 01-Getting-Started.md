@@ -10,6 +10,8 @@ We will be concerned with musical creation not analysis.  So loading a MIDI file
 
 * Code essentials
 
+First, make sure things work...
+
 [Example 1](../blob/main/ex-01-01.pl)
 
 * Handy debugging
