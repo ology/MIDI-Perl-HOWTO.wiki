@@ -5,3 +5,5 @@
 * Tempo as "beats per minute"
 
 [Example 2](../blob/main/ex-03-02.pl)
+
+* MIDI control change messages
