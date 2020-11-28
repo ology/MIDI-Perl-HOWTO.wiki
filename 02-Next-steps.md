@@ -1,6 +1,6 @@
 * Playing a MIDI file
-
-> timidity ex-01-04.pl.mid
+   - On the command-line with [timidity](http://timidity.sourceforge.net/)
+   > timidity ex-01-04.pl.mid
 
 * Using subroutines for tracks
 
