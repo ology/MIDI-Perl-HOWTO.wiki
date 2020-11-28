@@ -23,3 +23,10 @@ else {
    - With [Statistics::Distribution::Generator](https://metacpan.org/pod/Statistics::Distribution::Generator)
 
 * Counting beats
+
+```
+my $count = 0;
+my $sizes = { %MIDI::Simple::Length };
+...
+$count += $sizes->{$duration};
+```
