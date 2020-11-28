@@ -1,8 +1,12 @@
 * Exhibit A
 
-[polygenic](https://github.com/ology/Music/blob/master/polygenic)
+[drum-circle](https://github.com/ology/Music/blob/master/drum-circle)
 
 * Exhibit B
+
+[polygenic](https://github.com/ology/Music/blob/master/polygenic)
+
+* Exhibit C
 
 [chordal](https://github.com/ology/Music/blob/master/chordal)
 
