@@ -1,6 +1,6 @@
 * First things first
 
-This tutorial assumes that you have [Perl](https://www.perl.org/) installed and that you know how to install [CPAN](https://metacpan.org/) modules.  Also it assumes that if you want to go further, that you will read the documentation for the modules in this document!
+This tutorial assumes that you have [Perl](https://www.perl.org/) installed and that you know how to install [CPAN](https://metacpan.org/) modules.  Also it assumes that if you want to go further, that you will read the documentation for the modules referred to in this document!
 
 * Terminology
 
