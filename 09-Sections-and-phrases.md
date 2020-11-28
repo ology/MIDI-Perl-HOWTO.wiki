@@ -18,4 +18,10 @@ else {
 
 * Doing something by probability
 
+   - With [Math::Random::Discrete](https://metacpan.org/pod/Math::Random::Discrete)
+
+   - With [List::Util::WeightedChoice](https://metacpan.org/pod/List::Util::WeightedChoice)
+
+   - With [Statistics::Distribution::Generator](https://metacpan.org/pod/Statistics::Distribution::Generator)
+
 * Counting beats
