@@ -1,27 +1,27 @@
-* First things first
+### First things first
 
 This tutorial assumes that you have [Perl](https://www.perl.org/) installed, you can use it, and know how to install [CPAN](https://metacpan.org/) modules.  Also, it assumes that if you want to go further, that you will read the documentation for the modules referred to in this document.
 
-* Terminology
+### Terminology
 
 MIDI is full of domain specific vocabulary.  And [MIDI-Perl](https://metacpan.org/pod/MIDI) is full of its own!  For instance: channel, track, event, note, duration, control change, etc.  A "Track" is a thing in MIDI-Perl, but we will use the term generically to refer to a sequence of notes added to the score on a specific channel.  An "Event" is a granular aspect of the score, with which we will not concern ourselves.  "Note" is a sort of tricky term.  It is used both to refer to the pitch and duration.  For us, these two things are considered separately.  A "control change" is a message you give to the score to set things like reverb or chorus.
 
 We will be concerned with musical creation not analysis.  So loading a MIDI file and considering its contents will not be on the agenda.
 
-* Code essentials
+### Code essentials
 
 First, make sure things work...
 
 [Example 1](../blob/main/ex-01-01.pl)
 
-* Handy debugging
+### Handy debugging
 
 [Example 2](../blob/main/ex-01-02.pl)
 
-* Use a MIDI module and create a score object
+### Use a MIDI module and create a score object
 
 [Example 3](../blob/main/ex-01-03.pl)
 
-* Add notes and rests to the score and write it to a MIDI file
+### Add notes and rests to the score and write it to a MIDI file
 
 [Example 4](../blob/main/ex-01-04.pl)
