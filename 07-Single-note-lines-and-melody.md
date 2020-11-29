@@ -8,7 +8,7 @@ Please refer to the examples [1](../blob/main/ex-04-01.pl), [2](../blob/main/ex-
 
 * By mathematical computation
 
-   - use Music::Voss;
+   - With [Music::Voss](https://metacpan.org/pod/Music::Voss)
 
 * Bass-lines versus lines in higher registers
 
