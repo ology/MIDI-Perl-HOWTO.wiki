@@ -10,6 +10,10 @@ Please refer to the examples [1](../blob/main/ex-04-01.pl), [2](../blob/main/ex-
 
    - use Music::Voss;
 
+* Bass-lines versus lines in higher registers
+
+For a bass-line we should make sure it does not conflict in an ugly way with other parts.  To achieve this we can have it only play notes in the [pentatonic scale](https://en.wikipedia.org/wiki/Pentatonic_scale).
+
 * Phrasing and pauses
 
 This bit requires creativity and cannot really be programmed!  But, that being said, phrases *can* be generated with the previously covered [partitioning module](https://metacpan.org/pod/Music::Duration::Partition) combined with logical pitch generation...
