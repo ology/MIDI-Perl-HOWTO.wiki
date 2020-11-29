@@ -1,14 +1,14 @@
-* MIDI-Perl shortcuts
+### MIDI-Perl shortcuts
 
 MIDI-Perl has typing shortcuts for note duration values.  For a quarter-note this is 'qn'.  For a whole-note this is 'wn'.  A dotted half-note is indicated with 'dhn'.  An eighth-note triplet is indicated with 'ten'.
 
-* Higher resolution note durations
+### Higher resolution note durations
 
 For finer grained note durations, like 32nd, 64th, and 128th notes, use the [Music::Duration](https://metacpan.org/pod/Music::Duration) module.  These are given the typing shortcuts 'y', 'x', and 'o' respectively.  So for example, 'yn' would be a 32nd note, and 'ton' would be a 128th note triplet!
 
 [Example 1](../blob/main/ex-05-01.pl)
 
-* Duration partitions
+### Duration partitions
 
 A span of length (like a measure of 4 beats) can be partitioned into smaller fragments, thus making a rhythmic motif.
 
