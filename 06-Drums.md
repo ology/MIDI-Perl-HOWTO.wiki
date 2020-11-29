@@ -1,13 +1,15 @@
-* Create a [MIDI::Drummer::Tiny](https://metacpan.org/pod/MIDI::Drummer::Tiny) object
+### Create a [MIDI::Drummer::Tiny](https://metacpan.org/pod/MIDI::Drummer::Tiny) object
 
 [Example 1](../blob/main/ex-06-01.pl)
 
-* A steady pulse
+### A steady pulse
 
 [Example 2](../blob/main/ex-06-02.pl)
 
-* A backbeat rhythm
+### A backbeat rhythm
 
 [Example 3](../blob/main/ex-06-03.pl)
 
-* Making up unique grooves like [Clyde Stubblefield, Cold Sweat](https://github.com/ology/MIDI-Drummer-Tiny/blob/master/eg/cold-sweat)
+### Making up unique grooves
+
+   - [Clyde Stubblefield, Cold Sweat](https://github.com/ology/MIDI-Drummer-Tiny/blob/master/eg/cold-sweat)
