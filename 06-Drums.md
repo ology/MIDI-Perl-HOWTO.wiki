@@ -15,3 +15,5 @@
    - [Clyde Stubblefield, Cold Sweat](https://github.com/ology/MIDI-Drummer-Tiny/blob/master/eg/cold-sweat)
 
    - [John Bonham, Fool in the Rain](https://github.com/ology/MIDI-Drummer-Tiny/blob/master/eg/fool-in-the-rain)
+
+   - Drum [fills](https://github.com/ology/Music-Duration-Partition/blob/master/eg/drum-fills-advanced), anyone?
