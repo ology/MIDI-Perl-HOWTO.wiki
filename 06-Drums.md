@@ -13,3 +13,5 @@
 ### Making up unique grooves
 
    - [Clyde Stubblefield, Cold Sweat](https://github.com/ology/MIDI-Drummer-Tiny/blob/master/eg/cold-sweat)
+
+   - [John Bonham, Fool in the Rain](https://github.com/ology/MIDI-Drummer-Tiny/blob/master/eg/fool-in-the-rain)
