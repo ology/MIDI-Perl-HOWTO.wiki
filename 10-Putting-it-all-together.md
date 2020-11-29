@@ -22,4 +22,4 @@
 
    - Turn into an MP3 on the command-line
 
-`timidity -c ~/timidity.cfg foo.mid -Ow -o - | ffmpeg -i - -acodec libmp3lame -ab 64k ~/Music/foo.mp3`
+`timidity -c ~/timidity.cfg foo.mid -Ow -o - | ffmpeg -i - -acodec libmp3lame -ab 64k foo.mp3`
