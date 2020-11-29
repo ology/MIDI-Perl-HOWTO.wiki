@@ -1,16 +1,16 @@
-* Exhibit A
+### Exhibit A
 
 [drum-circle](https://github.com/ology/Music/blob/master/drum-circle)
 
-* Exhibit B
+### Exhibit B
 
 [polygenic](https://github.com/ology/Music/blob/master/polygenic)
 
-* Exhibit C
+### Exhibit C
 
 [chordal](https://github.com/ology/Music/blob/master/chordal)
 
-* What to do with the results?
+### What to do with the results?
 
    - Import into a [digital audio workstation](https://en.wikipedia.org/wiki/Digital_audio_workstation) (DAW)
 
