@@ -6,7 +6,7 @@ This is an involved subject.  Ideally, the different parts of a composition are 
 
 * Alternation math
 
-```
+```perl
 if ($i % 2 == 0) {
   $score->n('qn', $pitch, $vol);
   $score->r('qn');
@@ -24,7 +24,7 @@ else {
 
 * Counting beats
 
-```
+```perl
 my $count = 0;
 my $sizes = { %MIDI::Simple::Length };
 ...
