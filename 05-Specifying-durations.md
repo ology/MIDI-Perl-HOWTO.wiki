@@ -12,6 +12,6 @@ For finer grained note durations, like 32nd, 64th, and 128th notes, use the [Mus
 
 ### Duration partitions
 
-A span of length (like a measure of 4 beats) can be partitioned into smaller fragments, thus making a rhythmic motif.
+A span of length (like a measure of 4 beats) can be partitioned into smaller fragments with the [Music::Duration::Partition](https://metacpan.org/pod/Music::Duration::Partition) module, thus making a rhythmic motif.
 
 [Example 2](../blob/main/ex-05-02.pl)
