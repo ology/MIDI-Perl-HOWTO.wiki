@@ -1,3 +1,5 @@
+![](../blob/main/animal.jpg?raw=true)
+
 ### Create a [MIDI::Drummer::Tiny](https://metacpan.org/pod/MIDI::Drummer::Tiny) object
 
 [Example 1](../blob/main/ex-06-01.pl)
