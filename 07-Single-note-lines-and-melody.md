@@ -12,6 +12,8 @@ Please refer to the examples [1](../blob/main/ex-04-01.pl), [2](../blob/main/ex-
 
    - With [Music::Voss](https://metacpan.org/pod/Music::Voss)
 
+[kiloparsec](https://github.com/ology/Music/blob/master/kiloparsec)
+
 ### Bass-lines versus lines in higher registers
 
 For a bass-line we should make sure it does not conflict in an ugly way with other parts.  To achieve this we can have it only play notes in say, a [pentatonic scale](https://en.wikipedia.org/wiki/Pentatonic_scale), as is done in the [#3 example](../blob/main/ex-04-03.pl) above.  Also, bass notes tend to be held longer, say for a whole or half-note.  Too many quick notes for a long time, and it sounds like a solo!
