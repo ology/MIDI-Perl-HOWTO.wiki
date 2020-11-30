@@ -34,7 +34,7 @@ $count += $sizes->{$duration};
 
 ### Do something evolutionary
 
-   - With [AI::Genetic](https://metacpan.org/pod/AI::Genetic) or [AI::Genetic::Pro](https://metacpan.org/pod/AI::Genetic::Pro)
+   - With [AI::Genetic::Pro](https://metacpan.org/pod/AI::Genetic::Pro)
 
 ### In the wild
 
