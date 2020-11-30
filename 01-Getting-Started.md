@@ -1,6 +1,6 @@
 ### First things first
 
-This tutorial assumes that you have [Perl](https://www.perl.org/) installed, you can use it, and know how to install [CPAN](https://metacpan.org/) modules.  Also, it assumes that if you want to go further, that you will read the documentation for the modules referred to in this document.
+This tutorial assumes that you have [Perl](https://www.perl.org/) installed, you can use it, and know how to install [CPAN](https://metacpan.org/) modules.  Also, it assumes that if you want to go further, that you will read the documentation for the modules referred to in these pages.
 
 ### Terminology
 
@@ -22,6 +22,6 @@ First, make sure things work...
 
 [Example 3](../blob/main/ex-01-03.pl)
 
-### Add notes and rests to the score and write it to a MIDI file
+### Add notes and rests to the score, and write it to a MIDI file
 
 [Example 4](../blob/main/ex-01-04.pl)
