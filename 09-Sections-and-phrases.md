@@ -34,8 +34,18 @@ $count += $sizes->{$duration};
 
 ### Do something evolutionary
 
-   - With [AI::Genetic::Pro](https://metacpan.org/pod/AI::Genetic::Pro)
+   - With [AI::Genetic](https://metacpan.org/pod/AI::Genetic) or [AI::Genetic::Pro](https://metacpan.org/pod/AI::Genetic::Pro)
+
+### In the wild
 
 #### Exhibit A
 
+   - With [Music::Interval::Barycentric](https://metacpan.org/pod/Music::Interval::Barycentric)
+
 [barycenter4](https://github.com/ology/Music/blob/master/barycenter4) (beat counting, evolutionary)
+
+#### Exhibit B
+
+   -With [Music::Tension::Cope](https://metacpan.org/pod/Music::Tension::Cope)
+
+[cope-genetic](https://github.com/ology/Music/blob/master/cope-genetic) (beat counting, evolutionary)
