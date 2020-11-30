@@ -2,6 +2,10 @@
 
 This tutorial assumes that you have [Perl](https://www.perl.org/) installed, you can use it, and know how to install [CPAN](https://metacpan.org/) modules.  Also, it assumes that if you want to go further, that you will read the documentation for the modules referred to in these pages.
 
+### MIDI-Perl
+
+The modules in these pages depend upon [MIDI](https://metacpan.org/pod/MIDI), [MIDI::Simple](https://metacpan.org/pod/MIDI::Simple). Reading through those documents can be both helpful *and* possibly give you a headache. ;)
+
 ### Terminology
 
 MIDI is full of domain specific vocabulary.  And [MIDI-Perl](https://metacpan.org/pod/MIDI) is full of its own!  For instance: channel, track, event, note, duration, control change, etc.  A "Track" is a thing in MIDI-Perl, but we will use the term generically to refer to a sequence of notes added to the score on a specific channel.  An "Event" is a granular aspect of the score, with which we will not concern ourselves.  "Note" is a sort of tricky term.  It is used both to refer to the pitch and duration.  For us, these two things are considered separately.  A "control change" is a message you give to the score to set things like reverb or chorus.
