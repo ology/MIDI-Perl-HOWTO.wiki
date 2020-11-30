@@ -22,6 +22,7 @@ else {
 my $count = 0;
 my $sizes = { %MIDI::Simple::Length };
 ...
+$score->n($duration, $pitch);
 $count += $sizes->{$duration};
 ```
 
