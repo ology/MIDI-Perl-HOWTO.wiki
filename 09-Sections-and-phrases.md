@@ -22,6 +22,10 @@ else {
 
    - With [Statistics::Distribution::Generator](https://metacpan.org/pod/Statistics::Distribution::Generator)
 
+### Doing something evolutionary
+
+   - With [AI::Genetic::Pro](https://metacpan.org/pod/AI::Genetic::Pro) 
+
 ### Counting beats
 
 ```perl
