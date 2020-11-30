@@ -18,4 +18,6 @@ For MIDI-Perl "C4" and "60" are identical.
 
 ### Converting note formats
 
+   - With [Music::Note](https://metacpan.org/pod/Music::Note)
+
 [Example 4](../blob/main/ex-04-04.pl)
