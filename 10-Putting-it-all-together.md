@@ -20,6 +20,8 @@
 
    - Imagination!
 
+   - Use the generated MIDI bits within a larger composition.
+
    - Turn into an MP3 on the command-line
 
 `timidity foo.mid -Ow -o - | ffmpeg -i - -acodec libmp3lame -ab 64k foo.mp3`
