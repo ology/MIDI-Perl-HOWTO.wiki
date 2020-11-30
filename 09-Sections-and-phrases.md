@@ -16,16 +16,6 @@ else {
 }
 ```
 
-### Doing something by probability
-
-   - With [Math::Random::Discrete](https://metacpan.org/pod/Math::Random::Discrete) or [List::Util::WeightedChoice](https://metacpan.org/pod/List::Util::WeightedChoice)
-
-   - With [Statistics::Distribution::Generator](https://metacpan.org/pod/Statistics::Distribution::Generator)
-
-### Do something evolutionary
-
-   - With [AI::Genetic::Pro](https://metacpan.org/pod/AI::Genetic::Pro) 
-
 ### Counting beats
 
 ```perl
@@ -34,3 +24,13 @@ my $sizes = { %MIDI::Simple::Length };
 ...
 $count += $sizes->{$duration};
 ```
+
+### Doing something by probability
+
+   - With [Math::Random::Discrete](https://metacpan.org/pod/Math::Random::Discrete) or [List::Util::WeightedChoice](https://metacpan.org/pod/List::Util::WeightedChoice)
+
+   - With [Statistics::Distribution::Generator](https://metacpan.org/pod/Statistics::Distribution::Generator)
+
+### Do something evolutionary
+
+   - With [AI::Genetic::Pro](https://metacpan.org/pod/AI::Genetic::Pro)
