@@ -46,6 +46,6 @@ $count += $sizes->{$duration};
 
 #### Exhibit B
 
-   -With [Music::Tension::Cope](https://metacpan.org/pod/Music::Tension::Cope)
+   - With [Music::Tension::Cope](https://metacpan.org/pod/Music::Tension::Cope)
 
 [cope-genetic](https://github.com/ology/Music/blob/master/cope-genetic) (beat counting, evolutionary)
