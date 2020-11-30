@@ -8,6 +8,8 @@ For MIDI-Perl "C4" and "60" are identical.
 
 ### Within a scale
 
+   - With [Music::Scales](https://metacpan.org/pod/Music::Scales)
+
 [Example 2](../blob/main/ex-04-02.pl)
 
 ### Within an array of scales
