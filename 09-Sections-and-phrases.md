@@ -38,4 +38,4 @@ $count += $sizes->{$duration};
 
 #### Exhibit A
 
-[barycenter4](https://github.com/ology/Music/blob/master/barycenter4)
+[barycenter4](https://github.com/ology/Music/blob/master/barycenter4) (beat counting, evolutionary)
