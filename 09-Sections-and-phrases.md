@@ -35,3 +35,7 @@ $count += $sizes->{$duration};
 ### Do something evolutionary
 
    - With [AI::Genetic::Pro](https://metacpan.org/pod/AI::Genetic::Pro)
+
+#### Exhibit A
+
+[barycenter4](https://github.com/ology/Music/blob/master/barycenter4)
