@@ -43,9 +43,3 @@ $count += $sizes->{$duration};
    - With [Music::Interval::Barycentric](https://metacpan.org/pod/Music::Interval::Barycentric)
 
 [barycenter4](https://github.com/ology/Music/blob/master/barycenter4) (beat counting, evolutionary)
-
-#### Exhibit B
-
-   - With [Music::Tension::Cope](https://metacpan.org/pod/Music::Tension::Cope)
-
-[cope-genetic](https://github.com/ology/Music/blob/master/cope-genetic) (beat counting, evolutionary)
