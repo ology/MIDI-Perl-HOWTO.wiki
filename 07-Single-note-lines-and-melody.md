@@ -14,7 +14,7 @@ Please refer to the examples [1](../blob/main/ex-04-01.pl), [2](../blob/main/ex-
 
 #### Exhibit A
 
-   - [kiloparsec](https://github.com/ology/Music/blob/master/kiloparsec)
+[kiloparsec](https://github.com/ology/Music/blob/master/kiloparsec)
 
 ### Bass-lines versus lines in higher registers
 
