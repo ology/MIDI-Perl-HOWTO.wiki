@@ -16,9 +16,13 @@ First, make sure things work...
 
 ### Handy debugging
 
+   - With [Data::Dumper::Compact](https://metacpan.org/pod/Data::Dumper::Compact)
+
 [Example 2](../blob/main/ex-01-02.pl)
 
 ### Use a MIDI module and create a score object
+
+   - With [MIDI::Util](https://metacpan.org/pod/MIDI::Util)
 
 [Example 3](../blob/main/ex-01-03.pl)
 
