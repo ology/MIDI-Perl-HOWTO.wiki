@@ -18,8 +18,6 @@
 
    - Add better drums
 
-   - Imagination!
-
    - Use the generated MIDI bits within a larger composition.
 
    - Turn into an MP3 on the command-line
