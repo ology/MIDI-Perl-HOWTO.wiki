@@ -4,6 +4,8 @@ Please refer to the examples [1](../blob/main/ex-04-01.pl), [2](../blob/main/ex-
 
 ### By logical choice…
 
+   - With [Music::VoiceGen](https://metacpan.org/pod/Music::VoiceGen)
+
 [Example 1](../blob/main/ex-07-01.pl)
 
 ### By mathematical computation
