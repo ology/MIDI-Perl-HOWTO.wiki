@@ -4,7 +4,7 @@ This tutorial assumes that you have [Perl](https://www.perl.org/) installed, you
 
 ### MIDI-Perl
 
-The modules in these pages depend upon [MIDI](https://metacpan.org/pod/MIDI), [MIDI::Simple](https://metacpan.org/pod/MIDI::Simple). Reading through those documents can be both helpful *and* possibly give you a headache. ;)
+The modules in these pages depend upon [MIDI](https://metacpan.org/pod/MIDI) and [MIDI::Simple](https://metacpan.org/pod/MIDI::Simple). Reading through those documents can be both helpful *and* possibly give you a headache. ;)
 
 ### Terminology
 
