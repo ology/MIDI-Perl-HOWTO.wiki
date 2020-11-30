@@ -12,14 +12,14 @@
 
 ### What to do with the results?
 
-   - Import into a [digital audio workstation](https://en.wikipedia.org/wiki/Digital_audio_workstation) (DAW)
+   - Import into a [digital audio workstation](https://en.wikipedia.org/wiki/Digital_audio_workstation) (DAW).
 
-   - Reassign better patches
+   - Reassign better patches.
 
-   - Add better drums
+   - Add better drums.
 
    - Use the generated MIDI bits within a larger composition.
 
-   - Turn into an MP3 on the command-line
+   - Turn into an MP3 on the command-line:
 
 `timidity foo.mid -Ow -o - | ffmpeg -i - -acodec libmp3lame -ab 64k foo.mp3`
