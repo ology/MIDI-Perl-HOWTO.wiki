@@ -2,7 +2,7 @@
 
 ### Setting channels, patches, and note volume
 
-Use the [MIDI::Util](https://metacpan.org/pod/MIDI::Util) `set_chan_patch($score, $channel, $patch)` function to set the channel and the patch.
+Use the [MIDI::Util](https://metacpan.org/pod/MIDI::Util#set_chan_patch) `set_chan_patch($score, $channel, $patch)` function to set the channel and the patch.
 
 To set an individual note volume, add `'v' . $num` as an argument to the `$score->n()` method, where `$num` is an integer from 0 to 127.
 
