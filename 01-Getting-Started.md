@@ -1,6 +1,6 @@
 ### First things first
 
-This tutorial assumes that you have [Perl](https://www.perl.org/) installed, you can use it, and know how to install [CPAN](https://metacpan.org/) modules.  Also, it assumes that if you want to go further, that you will read the documentation for the modules referred to in these pages.
+This tutorial assumes that you have [Perl](https://www.perl.org/) installed and that you know how to use it.  Also, it assumes that if you want to go further, that you will read the documentation for the modules referred to in these pages.  Conveniently, they are all in a [cpanfile](../blob/main/cpanfile) for easy installation.  Please see [this repo's README](https://github.com/ology/MIDI-Perl-HOWTO#readme) for instructions.
 
 ### MIDI-Perl
 
