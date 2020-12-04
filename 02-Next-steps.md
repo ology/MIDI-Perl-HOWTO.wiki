@@ -11,7 +11,9 @@
    ```
    > cat ~/timidity.cfg
    # https://timtechsoftware.com/general-midi-soundfont-download/
-   soundfont /Users/gene/Downloads/GeneralUser_GS_SoftSynth_v144.sf2
+   #soundfont /Users/gene/Music/GeneralUser_GS_SoftSynth_v144.sf2
+   # https://member.keymusician.com/Member/FluidR3_GM/index.html
+   soundfont /Users/gene/Music/FluidR3_GM.sf2
    ```
 
 ### Using subroutines for tracks, and playing them simultaneously
