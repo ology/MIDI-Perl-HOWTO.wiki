@@ -1,3 +1,5 @@
+![](../blob/main/chord-harmony.jpg?raw=true)
+
 ### Allowed instrument voicings
 
 If we are to write a piece for the oboe patch, we should code such that the range of notes is within the possibilities for an oboe.  "The commonly accepted range for the oboe extends from B♭3 to about G6", according to [wikipedia](https://en.wikipedia.org/wiki/Oboe).
