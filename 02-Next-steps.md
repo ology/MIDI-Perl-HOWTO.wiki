@@ -1,3 +1,5 @@
+![](../blob/main/clown-feet.jpg?raw=true)
+
 ### Playing a MIDI file
 
    - With [VLC](https://www.videolan.org/vlc/index.html) in a GUI
