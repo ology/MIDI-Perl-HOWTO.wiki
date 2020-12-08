@@ -1,3 +1,5 @@
+![](../blob/main/choose-balls.jpg?raw=true)
+
 ### Named notes vs MIDI pitch numbers
 
 For MIDI-Perl "C4" and "60" are identical.
