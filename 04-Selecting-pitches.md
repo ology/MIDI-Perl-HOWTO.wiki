@@ -1,4 +1,4 @@
-![](../blob/main/choose-balls.jpg?raw=true)
+![](choose-balls.jpg?raw=true)
 
 ### Named notes vs MIDI pitch numbers
 
