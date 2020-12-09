@@ -1,4 +1,4 @@
-![](../blob/main/chord-harmony.jpg?raw=true)
+![](chord-harmony.jpg?raw=true)
 
 ### Allowed instrument voicings
 
