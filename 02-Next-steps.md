@@ -1,4 +1,4 @@
-![](../blob/main/clown-feet.jpg?raw=true)
+![](clown-feet.jpg?raw=true)
 
 ### Playing a MIDI file
 
