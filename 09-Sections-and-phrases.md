@@ -1,4 +1,4 @@
-![](../blob/main/xanakis.jpg?raw=true)
+![](xanakis.jpg?raw=true)
 
 ### Differentiation of parts
 
