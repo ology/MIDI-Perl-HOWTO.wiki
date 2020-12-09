@@ -1,4 +1,4 @@
-![](../blob/main/single-notes.jpg?raw=true)
+![](single-notes.jpg?raw=true)
 
 ### Random!
 
