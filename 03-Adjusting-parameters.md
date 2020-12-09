@@ -1,4 +1,4 @@
-![](../blob/main/goes-to-11.jpg?raw=true)
+![](goes-to-11.jpg?raw=true)
 
 ### Setting channels, patches, and note volume
 
