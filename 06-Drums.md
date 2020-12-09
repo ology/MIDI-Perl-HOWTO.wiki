@@ -1,4 +1,4 @@
-![](../blob/main/animal.jpg?raw=true)
+![](animal.jpg?raw=true)
 
 ### Create a [MIDI::Drummer::Tiny](https://metacpan.org/pod/MIDI::Drummer::Tiny) object
 
