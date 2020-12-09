@@ -1,4 +1,4 @@
-![](../blob/main/slide-rule.jpg?raw=true)
+![](slide-rule.jpg?raw=true)
 
 ### MIDI-Perl shortcuts
 
