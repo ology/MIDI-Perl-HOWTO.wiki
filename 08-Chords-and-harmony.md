@@ -32,4 +32,6 @@ Say we have a chord like C major (C4-E4-G4), and we want the first or second inv
 
 ### Chord progressions
 
+This is what we are really after.  Here is an example of a randomized state machine that selects chords from the major scale:
+
 [Example 5](../blob/main/ex-08-05.pl)
