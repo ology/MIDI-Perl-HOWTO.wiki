@@ -20,7 +20,7 @@ print ddc(\%tritones);
 
 ### Alternation math
 
-If we want to change phrases every other iteration (of `$i`), we can also use the `%` operator:
+If we want to change phrases every other iteration (of `$i` as in the above example), we can also use the `%` operator:
 
 ```perl
 if ($i % 2 == 0) {
