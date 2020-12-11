@@ -6,6 +6,18 @@ This is an involved subject.  Ideally, the different parts of a composition are 
 
 [Example 1](../blob/main/ex-09-01.pl)
 
+### Modulo arithmetic
+
+If we want to stay within a range of notes, say the chromatic scale of all notes, use the `%` operator.
+
+```perl
+    use Data::Dumper::Compact qw(ddc);
+    use Music::Scales qw(get_scale_notes);
+    my @notes = get_scale_notes('C', 'chromatic');
+    my %tritones = map { $notes[$_] => $notes[ ($_ + 6) % @notes ] } 0 .. $#notes;
+    print ddc(\%tritones);
+```
+
 ### Alternation math
 
 ```perl
