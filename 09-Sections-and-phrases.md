@@ -24,11 +24,11 @@ If we want to change phrases every other iteration (of `$i`), we can also use th
 
 ```perl
 if ($i % 2 == 0) {
-  $score->n('qn', $pitch, $vol);
+  $score->n('qn', $pitch);
   $score->r('qn');
 }
 else {
-  $score->n('hn', $pitch, $vol);
+  $score->n('hn', $pitch);
 }
 ```
 
