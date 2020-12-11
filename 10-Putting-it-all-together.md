@@ -12,6 +12,10 @@
 
 [chordal](https://github.com/ology/Music/blob/master/chordal)
 
+#### Exhibit D
+
+[progressive](https://github.com/ology/Music/blob/master/progressive)
+
 ### What to do with the results?
 
    - Import into a [digital audio workstation](https://en.wikipedia.org/wiki/Digital_audio_workstation) (DAW).
