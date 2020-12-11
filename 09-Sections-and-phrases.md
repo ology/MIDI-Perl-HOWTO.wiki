@@ -34,6 +34,8 @@ else {
 
 ### Counting beats
 
+If we want to count quarter-notes, do something like this:
+
 ```perl
 my $count = 0;
 my $sizes = { %MIDI::Simple::Length };
