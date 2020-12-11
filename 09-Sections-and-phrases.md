@@ -8,7 +8,7 @@ This is an involved subject.  Ideally, the different parts of a composition are 
 
 ### Modulo arithmetic
 
-If we want to stay within a range of notes, say the chromatic scale of all notes, use the `%` operator.
+If we want to stay within a range of notes, say the chromatic scale of all notes, use the `%` operator:
 
 ```perl
     use Data::Dumper::Compact qw(ddc);
@@ -19,6 +19,8 @@ If we want to stay within a range of notes, say the chromatic scale of all notes
 ```
 
 ### Alternation math
+
+If we want to change phrases every other iteration (of `$i`), we can also use the `%` operator:
 
 ```perl
 if ($i % 2 == 0) {
