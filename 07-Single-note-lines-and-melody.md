@@ -26,4 +26,6 @@ For a bass-line we should make sure it does not conflict in an ugly way with oth
 
 This bit requires creativity and cannot really be programmed!  But, that being said, phrases *can* be generated with the previously covered [partitioning module](https://metacpan.org/pod/Music::Duration::Partition) combined with logical pitch generation...
 
-   - With [Music::Canon](https://metacpan.org/pod/Music::Canon)
+### Traditional counterpoint techniques
+
+   - With [MIDI::Praxis::Variation](https://metacpan.org/pod/MIDI::Praxis::Variation)
