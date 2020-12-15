@@ -30,4 +30,8 @@ This bit requires creativity and cannot really be programmed!  But, that being s
 
    - With [Music::MelodicDevice::Inversion](https://metacpan.org/pod/Music::MelodicDevice::Inversion)
 
+Exhibit B
+
+[single-note-line](https://github.com/ology/Music-MelodicDevice-Inversion/blob/main/eg/single-note-line)
+
    - With [MIDI::Praxis::Variation](https://metacpan.org/pod/MIDI::Praxis::Variation)
