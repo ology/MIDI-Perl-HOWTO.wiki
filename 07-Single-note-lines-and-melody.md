@@ -28,4 +28,6 @@ This bit requires creativity and cannot really be programmed!  But, that being s
 
 ### Traditional counterpoint techniques
 
-TBD...
+    - With [Music::MelodicDevice::Inversion](https://metacpan.org/pod/Music::MelodicDevice::Inversion)
+
+    - With [MIDI::Praxis::Variation](https://metacpan.org/pod/MIDI::Praxis::Variation)
