@@ -35,3 +35,5 @@ Exhibit B
 [single-note-line](https://github.com/ology/Music-MelodicDevice-Inversion/blob/main/eg/single-note-line)
 
    - With [MIDI::Praxis::Variation](https://metacpan.org/pod/MIDI::Praxis::Variation)
+
+   - With [Music::Canon](https://metacpan.org/pod/Music::Canon)
