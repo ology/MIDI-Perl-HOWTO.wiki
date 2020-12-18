@@ -34,8 +34,8 @@ This bit requires creativity and cannot really be programmed!  But, that being s
 
    - With [Music::MelodicDevice::Ornamentation](https://metacpan.org/pod/Music::MelodicDevice::Ornamentation)
 
+   - With [Music::Canon](https://metacpan.org/pod/Music::Canon)
+
 Exhibit B
 
 [single-note-line](https://github.com/ology/Music-MelodicDevice-Inversion/blob/main/eg/single-note-line)
-
-   - With [Music::Canon](https://metacpan.org/pod/Music::Canon)
