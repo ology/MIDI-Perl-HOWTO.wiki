@@ -35,3 +35,7 @@ Say we have a chord like C major (C4-E4-G4), and we want the first or second inv
 This is what we are really after.  Here is an example of a randomized state machine that selects chords from the major scale using the default settings of the [Music::Chord::Progression](https://metacpan.org/release/Music-Chord-Progression) module:
 
 [Example 5](../blob/main/ex-08-05.pl)
+
+Exhibit A
+
+[chord-melody](https://github.com/ology/Music/blob/master/chord-melody)
