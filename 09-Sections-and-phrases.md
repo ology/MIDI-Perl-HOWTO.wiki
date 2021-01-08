@@ -4,6 +4,8 @@
 
 This is an involved subject.  Ideally, the different parts of a composition are distinct.  If the piece starts slow (i.e. with a low note density per measure - not tempo change), then the next section should be more dense, then less again. Start quiet and soft? Follow with loud.  If a part is staccato and edgy, it may be followed by a smooth legato section.  Low register first, then higher register next.  Etc, etc.  If a piece never changes, it is monotonous!
 
+However that being said, consider ["Thursday Afternoon"](https://www.youtube.com/watch?v=TTHF2Dfw1Dg) by Brian Eno. Brilliant.
+
 [Example 1](../blob/main/ex-09-01.pl) (legato/staccato)
 
 ### Modulo arithmetic
