@@ -19,8 +19,8 @@ To set an individual note volume, add `'v' . $num` as an argument to the `$score
 ```
 my $channel = 0; # 0-15
 my $pan = 10;
-my $pan_value = 63; # 0-127
-$score->control_change($channel, $pan, $pan_value);
+my $value = 63; # 0-127
+$score->control_change($channel, $pan, $value);
 ```
 
 And here's how to set the reverb (CC#91 0-127):
@@ -28,6 +28,6 @@ And here's how to set the reverb (CC#91 0-127):
 ```
 my $channel = 0;
 my $verb = 91;
-my $verb_value = 0; # No reverb
-$score->control_change($channel, $verb, $verb_value);
+my $value = 0; # No reverb
+$score->control_change($channel, $verb, $value);
 ```
