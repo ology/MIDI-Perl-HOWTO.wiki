@@ -16,6 +16,10 @@ Same with the guitar.  A standard tuned guitar has its lowest note at E2.  Codin
 
 Here, the handy [Music::Chord::Note](https://metacpan.org/pod/Music::Chord::Note) module is used.
 
+#### Exhibit A
+
+[modal-chords](https://github.com/ology/Music/blob/master/modal-chords)
+
 Another option, if constructing guitar chords, is to use the [MIDI::Chord::Guitar](https://metacpan.org/pod/MIDI::Chord::Guitar) module. For example: [Autumn Leaves](https://github.com/ology/MIDI-Chord-Guitar/blob/main/eg/autumn-leaves)
 
 ### Use a dyad
@@ -36,6 +40,6 @@ This is what we are really after.  Here is an example of a randomized state mach
 
 [Example 5](../blob/main/ex-08-05.pl)
 
-Exhibit A
+#### Exhibit B
 
 [chord-melody](https://github.com/ology/Music/blob/master/chord-melody)
