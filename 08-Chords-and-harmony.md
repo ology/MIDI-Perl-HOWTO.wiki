@@ -24,7 +24,7 @@ Another option, if wanting to construct guitar chords, is to use the [MIDI::Chor
 
 #### Exhibit B
 
-[Autumn Leaves](https://github.com/ology/MIDI-Chord-Guitar/blob/main/eg/autumn-leaves)
+[autumn-leaves](https://github.com/ology/MIDI-Chord-Guitar/blob/main/eg/autumn-leaves)
 
 ### Use a dyad
 
