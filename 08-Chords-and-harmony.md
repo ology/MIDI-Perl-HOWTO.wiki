@@ -20,6 +20,10 @@ Another option, if wanting to construct guitar chords, is to use the [MIDI::Chor
 
 #### Exhibit A
 
+[modal-chords](https://github.com/ology/Music/blob/master/modal-chords)
+
+#### Exhibit B
+
 [autumn-leaves](https://github.com/ology/MIDI-Chord-Guitar/blob/main/eg/autumn-leaves)
 
 ### Use a dyad
@@ -40,6 +44,6 @@ This is what we are really after.  Here is an example of a randomized state mach
 
 [Example 5](../blob/main/ex-08-05.pl)
 
-#### Exhibit B
+#### Exhibit C
 
 [chord-melody](https://github.com/ology/Music/blob/master/chord-melody)
