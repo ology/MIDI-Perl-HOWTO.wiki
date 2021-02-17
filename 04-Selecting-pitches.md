@@ -30,7 +30,7 @@ But this page is about selection...
 
 [Example 3](../blob/main/ex-04-03.pl)
 
-### Converting note formats
+### Sidebar: Converting note formats
 
    - With [Music::Note](https://metacpan.org/pod/Music::Note)
 
