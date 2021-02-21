@@ -56,8 +56,14 @@ $count += $sizes->{$duration};
 
    - With [AI::Genetic::Pro](https://metacpan.org/pod/AI::Genetic::Pro)
 
-### In the wild
+### Do something with fragments
 
 #### Exhibit A
+
+[in-c-randomized](https://github.com/ology/Music/blob/master/in-c-randomized)
+
+### In the wild
+
+#### Exhibit B
 
 [barycenter4](https://github.com/ology/Music/blob/master/barycenter4) (beat counting, evolutionary)
