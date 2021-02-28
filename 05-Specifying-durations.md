@@ -2,7 +2,7 @@
 
 ### MIDI-Perl shortcuts
 
-MIDI-Perl has typing shortcuts for note duration values.  For a quarter-note this is 'qn'.  For a whole-note this is 'wn'.  A dotted half-note is indicated with 'dhn'.  An eighth-note triplet is indicated with 'ten'.
+MIDI-Perl has typing shortcuts for note duration values.  For a quarter-note this is 'qn'.  For a whole-note this is 'wn'.  A dotted half-note is indicated with 'dhn'.  A single triplet eighth-note is indicated with 'ten'.
 
 Also, for completeness sake, MIDI duration can be given as `'d' . $num`, where `$num` can be any integer from 1 on up.  A quarter-note is equal to `d96`.  In this tutorial, we will only use the traditional valued, note duration shortcuts as previously described.
 
