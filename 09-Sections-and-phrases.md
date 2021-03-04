@@ -65,9 +65,3 @@ $count += $sizes->{$duration};
 #### Exhibit B
 
 [in-c-randomized](https://github.com/ology/Music/blob/master/in-c-randomized)
-
-### In the wild
-
-#### Exhibit C
-
-[barycenter4](https://github.com/ology/Music/blob/master/barycenter4) (beat counting, evolutionary)
