@@ -56,12 +56,8 @@ $count += $sizes->{$duration};
 
    - With [AI::Genetic::Pro](https://metacpan.org/pod/AI::Genetic::Pro)
 
-#### Exhibit A
-
-[ai-genetic-pro](https://github.com/ology/Music/blob/master/ai-genetic-pro)
-
 ### Do something with fragments
 
-#### Exhibit B
+#### Exhibit A
 
 [in-c-randomized](https://github.com/ology/Music/blob/master/in-c-randomized)
