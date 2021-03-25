@@ -20,4 +20,6 @@
 
    - John Bonham, [Fool in the Rain](https://github.com/ology/MIDI-Drummer-Tiny/blob/master/eg/fool-in-the-rain)
 
+### Algorithmic drums
+
    - *Quasi-random* [drum lines](https://github.com/ology/Music/blob/master/rand-drums), anyone?
