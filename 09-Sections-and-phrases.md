@@ -39,7 +39,7 @@ else {
 If we want to count quarter-notes, do something like this:
 
 ```perl
-use constant TICKS => 96;
+use constant TICKS => 96; # MIDI::Simple value equal to a quarter note duration
 
 my $count = 0;
 my $sizes = { %MIDI::Simple::Length };
