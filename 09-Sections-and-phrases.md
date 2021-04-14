@@ -39,11 +39,19 @@ else {
 If we want to count quarter-notes, do something like this:
 
 ```perl
+use constant TICKS => 96;
+
 my $count = 0;
 my $sizes = { %MIDI::Simple::Length };
 ...
 $score->n($duration, $pitch);
-$count += $sizes->{$duration};
+
+if ($duration =~ /^d(\d+)$/) {
+  $count += sprintf '%0.f', $1 / TICKS;
+}
+else {
+  $count += $MIDI::Simple::Length{$duration};
+}
 ```
 
 ### Do something statistically
