@@ -36,22 +36,15 @@ else {
 
 ### Counting beats
 
-If we want to count quarter-notes, do something like this:
+If we want to count quarter-notes, do this with [MIDI::Util](https://metacpan.org/pod/MIDI::Util):
 
 ```perl
-use constant TICKS => 96; # MIDI::Simple value equal to a quarter note duration
-
+use MIDI::Util qw(dura_size);
+...
 my $count = 0;
-my $sizes = { %MIDI::Simple::Length };
 ...
 $score->n($duration, $pitch);
-
-if ($duration =~ /^d(\d+)$/) {
-  $count += sprintf '%0.f', $1 / TICKS;
-}
-else {
-  $count += $MIDI::Simple::Length{$duration};
-}
+$count += dura_size($duration);
 ```
 
 ### Do something statistically
