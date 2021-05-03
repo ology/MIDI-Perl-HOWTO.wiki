@@ -2,7 +2,7 @@
 
 #### Exhibit A
 
-[blue-monk](https://github.com/ology/Music/blob/master/blue-monk)
+[blue-monk](https://github.com/ology/Music/blob/master/blue-monk) (Not an algorithmic composition, but illustrative nonetheless.)
 
 #### Exhibit B
 
