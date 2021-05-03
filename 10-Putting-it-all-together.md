@@ -2,17 +2,21 @@
 
 #### Exhibit A
 
-[drum-circle](https://github.com/ology/Music/blob/master/drum-circle)
+[blue-monk](https://github.com/ology/Music/blob/master/blue-monk)
 
 #### Exhibit B
 
-[polygenic](https://github.com/ology/Music/blob/master/polygenic)
+[drum-circle](https://github.com/ology/Music/blob/master/drum-circle)
 
 #### Exhibit C
 
-[chordal](https://github.com/ology/Music/blob/master/chordal)
+[polygenic](https://github.com/ology/Music/blob/master/polygenic)
 
 #### Exhibit D
+
+[chordal](https://github.com/ology/Music/blob/master/chordal)
+
+#### Exhibit E
 
 [progressive](https://github.com/ology/Music/blob/master/progressive)
 
