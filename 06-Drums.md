@@ -23,3 +23,7 @@
 ### Algorithmic drums
 
    - *Quasi-random* [drum lines](https://github.com/ology/Music/blob/master/rand-drums), anyone?
+
+### Selecting a random groove
+
+   - From *16,777,216* possibilities: [random-beat](https://github.com/ology/Music/blob/master/random-beat)
