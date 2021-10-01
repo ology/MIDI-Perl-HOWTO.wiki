@@ -20,4 +20,6 @@
 
 ### Using subroutines for tracks, and playing them simultaneously
 
-[Example 1](../blob/main/ex-02-01.pl)
+Using filthy globals: [Example 1](../blob/main/ex-02-01.pl)
+
+With proper variable passing: [Example 2](../blob/main/ex-02-02.pl)
