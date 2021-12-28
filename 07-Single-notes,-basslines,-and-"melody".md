@@ -32,7 +32,7 @@ Exhibit B
 
 This bit requires creativity and cannot really be programmed!  But, that being said, phrases *can* be generated with the previously covered [partitioning module](https://metacpan.org/pod/Music::Duration::Partition) combined with logical pitch generation...
 
-### Traditional counterpoint techniques
+### Traditional techniques
 
    - With [Music::MelodicDevice::Transposition](https://metacpan.org/pod/Music::MelodicDevice::Transposition)
 
