@@ -44,7 +44,7 @@ This bit requires creativity and cannot really be programmed!  But, that being s
 
 Exhibit C
 
-[single-note-line](https://github.com/ology/Music-MelodicDevice-Inversion/blob/main/eg/single-note-line)
+[inversion](https://github.com/ology/Music-MelodicDevice-Inversion/blob/main/eg/single-note-line)
 
 Exhibit D
 
