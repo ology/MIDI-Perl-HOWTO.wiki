@@ -59,6 +59,8 @@ $count += dura_size($duration);
 
 ### Do something with fragments
 
-#### Exhibit A
+#### Exhibits A & B
 
 [in-c-randomized](https://github.com/ology/Music/blob/master/in-c-randomized)
+
+[dice-game](https://github.com/ology/Music/blob/master/dice-game)
