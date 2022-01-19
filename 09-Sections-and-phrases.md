@@ -57,7 +57,7 @@ $count += dura_size($duration);
 
    - With [AI::Genetic::Pro](https://metacpan.org/pod/AI::Genetic::Pro)
 
-### Do something with fragments
+### Do something with motif fragments
 
 #### Exhibits A & B
 
