@@ -30,7 +30,7 @@ Exhibit B
 
 ### Phrasing and pauses
 
-This bit requires creativity!  But, that being said, phrases *can* be generated with the previously covered [partitioning module](https://metacpan.org/pod/Music::Duration::Partition) combined with logical pitch generation...
+This bit requires creativity!  That being said, phrases *can* be generated with the previously covered [partitioning module](https://metacpan.org/pod/Music::Duration::Partition) combined with logical pitch generation...
 
 ### Traditional techniques
 
