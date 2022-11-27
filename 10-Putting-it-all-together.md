@@ -20,6 +20,10 @@
 
 [progressive](https://github.com/ology/Music/blob/master/progressive)
 
+#### Exhibit F
+
+Here is my detailed write-up (with audio) of a handy, jazz improv [practice tool](https://ology.github.io/2022/11/25/twelve-bar-jazz-practice/).
+
 ### What to do with the results?
 
    - Import into a [digital audio workstation](https://en.wikipedia.org/wiki/Digital_audio_workstation) (DAW).
