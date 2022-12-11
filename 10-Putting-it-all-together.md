@@ -20,9 +20,11 @@
 
 [progressive](https://github.com/ology/Music/blob/master/progressive)
 
-#### Exhibit F
+#### Exhibits F
 
-Here is my detailed write-up (with audio) of a handy, jazz improv [practice tool](https://ology.github.io/2022/11/25/twelve-bar-jazz-practice/).
+* Here is my detailed write-up (with audio) of a handy, jazz improv [practice tool](https://ology.github.io/2022/11/25/twelve-bar-jazz-practice/).
+
+* And here is its cousin: [Rock-Tool](https://github.com/ology/Rock-Tool)
 
 ### What to do with the results?
 
