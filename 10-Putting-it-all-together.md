@@ -16,9 +16,9 @@
 
 [chordal](https://github.com/ology/Music/blob/master/chordal)
 
-#### Exhibit E
+#### Exhibits E
 
-[progressive](https://github.com/ology/Music/blob/master/progressive)
+[progressive](https://github.com/ology/Music/blob/master/progressive) and [algo-progression](https://github.com/ology/Music/blob/master/algo-progression)
 
 #### Exhibits F
 
