@@ -36,7 +36,7 @@ Say we have a chord like C major (C4-E4-G4), and we want the first or second inv
 
 Perform Neo-Riemannian operations on major and minor triads, and seventh chords with the excellent [Music::NeoRiemannianTonnetz](https://metacpan.org/pod/Music::NeoRiemannianTonnetz) module.
 
-And here is a simple use of that: [NRO](https://github.com/ology/Music/blob/master/nro)
+And here is a simple example: [NRO](https://github.com/ology/Music/blob/master/nro)
 
 ### Chord progressions
 
