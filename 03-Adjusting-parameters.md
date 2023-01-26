@@ -1,6 +1,6 @@
 ![](goes-to-11.jpg?raw=true)
 
-### Setting channels, patches, and note volume, etc.
+### Setting channels, patches, and note volume
 
 Use the [MIDI::Util](https://metacpan.org/pod/MIDI::Util#set_chan_patch) `set_chan_patch($score, $channel, $patch)` function to set the channel and the patch.
 
