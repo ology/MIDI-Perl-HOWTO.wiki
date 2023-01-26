@@ -10,7 +10,7 @@ Please use the [midi-simple-dump](https://github.com/ology/Music/blob/master/mid
 
 ### Higher resolution note durations
 
-For finer grained note durations, like 32nd, 64th, and 128th notes, use the [Music::Duration](https://metacpan.org/pod/Music::Duration) module.  These are given by the typing shortcuts `y`, `x`, and `o` respectively.  So for example, `yn` would be a 32nd note, and `ton` would be a 128th note triplet!
+For finer grained note durations, like 32nd, 64th, and 128th notes, use the [Music::Duration](https://metacpan.org/pod/Music::Duration) module.  These are given by the typing shortcuts `y`, `x`, and `z` respectively.  So for example, `yn` would be a 32nd note, and `tzn` would be a 128th note triplet!
 
 [Example 1](../blob/main/ex-05-01.pl) (And try replacing "Music::Duration" with "MIDI::Simple", then re-run.)
 
