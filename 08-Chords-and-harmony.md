@@ -49,7 +49,3 @@ This is what we are really after.  Here is an example of a randomized state mach
 #### Exhibit C
 
 [chord-melody](https://github.com/ology/Music/blob/master/chord-melody)
-
-### Allowed instrument voicings
-
-If we are to write a piece for the oboe patch, we should code such that the range of notes is within the possibilities for an oboe.  "The commonly accepted range for the oboe extends from B♭3 to about G6", according to [wikipedia](https://en.wikipedia.org/wiki/Oboe).  Same goes for the all other instruments.
