@@ -49,3 +49,7 @@ Exhibit C
 Exhibit D
 
 [ode-to-joy](https://github.com/ology/Music-MelodicDevice-Ornamentation/blob/main/eg/ode-to-joy)
+
+### Allowed instrument voicings
+
+If we are to write a piece for the oboe patch, we should code such that the range of notes is within the possibilities for an oboe.  "The commonly accepted range for the oboe extends from B♭3 to about G6", according to [wikipedia](https://en.wikipedia.org/wiki/Oboe).  Same goes for the all other instruments.
