@@ -28,6 +28,8 @@ Exhibit B
 
 [algo-progression](https://github.com/ology/Music/blob/master/algo-progression)
 
+(And even though its name doesn't give it way, you can use the above Bassline generator module to produce notes in a higher octave. These notes can then be rhythmically phrased with [Music::Duration::Partition](https://metacpan.org/pod/Music::Duration::Partition) to make a melodic line!)
+
 ### Phrasing and pauses
 
 This bit requires creativity!  That being said, phrases *can* be generated with the previously covered [partitioning module](https://metacpan.org/pod/Music::Duration::Partition) combined with logical pitch generation...
