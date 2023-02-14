@@ -1,6 +1,6 @@
 ![](single-notes.jpg?raw=true)
 
-### Random!
+### At random!
 
 Please refer to the examples [1](../blob/main/ex-04-01.pl), [2](../blob/main/ex-04-02.pl), and [3](../blob/main/ex-04-03.pl) on the [Selecting pitches](https://github.com/ology/MIDI-Perl-HOWTO/wiki/04-Selecting-pitches) page.
 
