@@ -18,6 +18,10 @@ Exhibit A
 
 [kiloparsec](https://github.com/ology/Music/blob/master/kiloparsec)
 
+    - With [Math::Random::Discrete](https://metacpan.org/pod/Math::Random::Discrete)
+
+For example, check out the SYNOPSIS of [Music::RhythmSet::Voice](https://metacpan.org/pod/Music::RhythmSet::Voice)
+
 ### Bass-lines versus lines in higher registers
 
 For a bass-line we should make sure it does not conflict in an ugly way with other parts.  To achieve this we can have it only play notes in say, a [pentatonic scale](https://en.wikipedia.org/wiki/Pentatonic_scale), as is done in the [#3 example](../blob/main/ex-04-03.pl) above.  Also, bass notes tend to be held longer, say for a whole or half-note.  Too many quick notes for a long time, and it sounds like a solo!
