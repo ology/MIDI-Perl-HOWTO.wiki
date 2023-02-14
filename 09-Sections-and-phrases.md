@@ -57,6 +57,10 @@ $count += dura_size($duration);
 
    - With [AI::Genetic::Pro](https://metacpan.org/pod/AI::Genetic::Pro)
 
+### Do something "quantum"
+
+   - With, for instance [Quantum::Superpositions::Lazy](https://metacpan.org/pod/Quantum::Superpositions::Lazy)
+
 ### Do something with motif fragments
 
 #### Exhibits A & B
