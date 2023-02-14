@@ -49,7 +49,7 @@ $count += dura_size($duration);
 
 ### Do something statistically
 
-   - With [Math::Random::Discrete](https://metacpan.org/pod/Math::Random::Discrete) or [List::Util::WeightedChoice](https://metacpan.org/pod/List::Util::WeightedChoice)
+   - With [Math::Random::Discrete](https://metacpan.org/pod/Math::Random::Discrete), as mentioned earlier, or [List::Util::WeightedChoice](https://metacpan.org/pod/List::Util::WeightedChoice)
 
    - With [Statistics::Distribution::Generator](https://metacpan.org/pod/Statistics::Distribution::Generator)
 
