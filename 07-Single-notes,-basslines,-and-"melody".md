@@ -18,7 +18,7 @@ Exhibit A
 
 [kiloparsec](https://github.com/ology/Music/blob/master/kiloparsec)
 
-    - With [Math::Random::Discrete](https://metacpan.org/pod/Math::Random::Discrete)
+   - With [Math::Random::Discrete](https://metacpan.org/pod/Math::Random::Discrete)
 
 For example, check out the SYNOPSIS of [Music::RhythmSet::Voice](https://metacpan.org/pod/Music::RhythmSet::Voice)
 
