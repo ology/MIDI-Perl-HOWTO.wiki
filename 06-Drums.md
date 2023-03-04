@@ -24,6 +24,8 @@
 
 ### Algorithmic drums
 
+   - With combinatorial sequences from [Music::CreatingRhythms](https://metacpan.org/dist/Music-CreatingRhythms) like, [play-set.pl](https://github.com/ology/Music-CreatingRhythms/blob/main/eg/play-set.pl)
+
    - *Quasi-random* [drum lines](https://github.com/ology/Music/blob/master/rand-drums), anyone?
 
 ### Selecting a random groove
