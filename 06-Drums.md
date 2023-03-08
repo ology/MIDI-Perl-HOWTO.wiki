@@ -26,6 +26,7 @@
 
    - With combinatorial sequences from [Music::CreatingRhythms](https://metacpan.org/dist/Music-CreatingRhythms) like,
       - [euclidean-beats](https://github.com/ology/Music/blob/master/euclidean-beats)
+      - or the program [patterns](https://github.com/ology/MIDI-Drummer-Tiny/blob/master/eg/patterns)
 
    - *Quasi-random* [drum lines](https://github.com/ology/Music/blob/master/rand-drums), anyone?
 
