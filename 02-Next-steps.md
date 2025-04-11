@@ -21,7 +21,9 @@
 
    - On the command-line with [fluidsynth](https://www.fluidsynth.org/) (on my mac):
 
-   `> fluidsynth -a coreaudio -m coremidi -g 2.0 ~/Music/soundfont/FluidR3_GM.sf2 ex-01-04.pl.mid`
+   ```
+    > fluidsynth -a coreaudio -m coremidi -g 2.0 ~/Music/soundfont/FluidR3_GM.sf2 ex-01-04.pl.mid
+    ```
 
 ### Using subroutines for tracks, and playing them simultaneously
 
