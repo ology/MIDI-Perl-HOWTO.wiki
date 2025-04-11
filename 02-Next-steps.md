@@ -6,9 +6,10 @@
 
    - On the command-line with [timidity](http://timidity.sourceforge.net/):
 
-   `> timidity -Od ex-01-04.pl.mid`
-
-   `> timidity -Od -c ~/timidity.cfg ex-01-04.pl.mid`
+   ```
+   > timidity -Od ex-01-04.pl.mid
+   > timidity -Od -c ~/timidity.cfg ex-01-04.pl.mid
+   ```
 
    ```
    > cat ~/timidity.cfg
